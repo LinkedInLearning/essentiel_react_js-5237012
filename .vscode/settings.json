@@ -14,8 +14,8 @@
   "editor.useTabStops": true,
   "emmet.triggerExpansionOnTab": true,
   "files.autoSave": "afterDelay",
-  "terminal.integrated.fontSize": 18,
-  "workbench.colorTheme": "LinkedIn Learning Dark",
+  "terminal.integrated.fontSize": 16,
+  "workbench.colorTheme": "codeSTACKr Theme",
   "workbench.fontAliasing": "antialiased",
   "workbench.statusBar.visible": true
 }
