@@ -17,5 +17,6 @@
   "terminal.integrated.fontSize": 16,
   "workbench.colorTheme": "codeSTACKr Theme",
   "workbench.fontAliasing": "antialiased",
-  "workbench.statusBar.visible": true
+  "workbench.statusBar.visible": true,
+  "editor.gotoLocation.multipleDefinitions": "goto"
 }
